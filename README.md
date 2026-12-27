@@ -1,16 +1,8 @@
 # Astri Music — Official Releases
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;b&gt;Aplikasi pemutar musik Android gratis, ringan, tanpa login.&lt;/b&gt;&lt;br/&gt;
-  Putar musik di latar belakang, baca lirik, atur antrean, dan download lagu langsung ke HP kamu.
-&lt;/p&gt;
+**Aplikasi pemutar musik Android gratis, ringan, tanpa login.** Putar musik di latar belakang, baca lirik, atur antrean, dan download lagu langsung ke HP kamu.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/yogaptc/astri-music-releases/releases/latest&quot;&gt;&lt;b&gt;⬇️ Download APK Terbaru&lt;/b&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;https://musik-psi-gules.vercel.app&quot;&gt;&lt;b&gt;🌐 Buka Versi Web&lt;/b&gt;&lt;/a&gt;
-&lt;/p&gt;
-
----
+**[Download APK Terbaru](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fyogaptc%2Fastri-music-releases%2Freleases%2Flatest)** · **[Buka Versi Web](https://www.google.com/search?q=https%3A%2F%2Fmusik-psi-gules.vercel.app)**
 
 ## Fitur Unggulan
 
@@ -22,8 +14,6 @@
 - **Update Mudah** — Notifikasi dan instalasi pembaruan APK langsung dari dalam aplikasi.
 - **Riwayat & Playlist** — Kelola playlist buatan sendiri, lagu favorit, album/artis tersimpan, dan riwayat putar.
 
----
-
 ## Cara Install di Android
 
 1. Buka halaman **[Releases Terbaru](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fyogaptc%2Fastri-music-releases%2Freleases%2Flatest)**.
@@ -31,8 +21,6 @@
 3. Buka file APK yang sudah diunduh.
 4. Jika muncul peringatan izin instalasi dari sumber ini, pilih **Izinkan / Allow**, lalu tekan **Install**.
 5. Untuk pengguna versi lama, **tidak perlu uninstall** — cukup install APK baru langsung di atas versi sebelumnya agar playlist & favorit tetap aman.
-
----
 
 ## Pertanyaan Umum (FAQ)
 
@@ -48,8 +36,6 @@ Tersimpan di penyimpanan internal pada folder `Downloads/Astri Music/`.
 **Bisa dipakai di HP selain Android?**  
 Kamu tetap bisa memakai [versi web Astri Music](https://www.google.com/search?q=https%3A%2F%2Fmusik-psi-gules.vercel.app) langsung lewat browser.
 
----
-
 ## Kontak & Dukungan
 
 Ada kendala, bug, atau saran fitur baru? Hubungi developer langsung:
@@ -57,8 +43,6 @@ Ada kendala, bug, atau saran fitur baru? Hubungi developer langsung:
 - **Yoga Astri Yudistira**
 - [Instagram](https://www.instagram.com/yoga.ptc?bqrl=bTdsc2s4eWFzcGR5)
 - [Facebook](https://www.facebook.com/share/1DsXm3Toad/)
-
----
 
 ## Credit
 
