@@ -1,56 +1,65 @@
-# Astri Music
+# Astri Music — Official Releases
 
-Pemutar musik gratis bergaya Spotify dengan katalog YouTube Music. Tanpa akun.
+&lt;p align=&quot;center&quot;&gt;
+  &lt;b&gt;Aplikasi pemutar musik Android gratis, ringan, tanpa login.&lt;/b&gt;&lt;br/&gt;
+  Putar musik di latar belakang, baca lirik, atur antrean, dan download lagu langsung ke HP kamu.
+&lt;/p&gt;
 
-**[⬇ Download APK terbaru](https://github.com/yogaptc/astri-music-releases/releases/latest/download/Astri-Music.apk)** · **[Buka versi web](https://musik-psi-gules.vercel.app)**
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://github.com/yogaptc/astri-music-releases/releases/latest&quot;&gt;&lt;b&gt;⬇️ Download APK Terbaru&lt;/b&gt;&lt;/a&gt; ·
+  &lt;a href=&quot;https://musik-psi-gules.vercel.app&quot;&gt;&lt;b&gt;🌐 Buka Versi Web&lt;/b&gt;&lt;/a&gt;
+&lt;/p&gt;
 
-## Cara pasang (Android)
+---
 
-1. Download APK dari tombol di atas.
-2. Buka file-nya. Kalau diminta, izinkan **Instal aplikasi tidak dikenal** untuk browser yang dipakai.
-3. Tekan **Instal**.
+## Fitur Unggulan
 
-## Fitur
+- **Putar di Latar Belakang Mulus** — Musik tetap jalan saat layar mati atau pindah aplikasi, lengkap dengan kontrol di notifikasi & layar kunci.
+- **Tanpa Login** — Langsung cari dan putar lagu tanpa perlu masuk akun apa pun.
+- **Download Langsung ke HP** — Simpan audio favorit ke folder `Downloads/Astri Music/` dengan notifikasi progres.
+- **Lirik & Antrean Praktis** — Card lirik ringkas & responsif yang bisa diperbesar ke layar penuh.
+- **Sleep Timer Akurat** — Berhenti otomatis sesuai waktu yang dipilih meski layar HP mati.
+- **Update Mudah** — Notifikasi dan instalasi pembaruan APK langsung dari dalam aplikasi.
+- **Riwayat & Playlist** — Kelola playlist buatan sendiri, lagu favorit, album/artis tersimpan, dan riwayat putar.
 
-### Jelajah
-- Home berisi sapaan, lagu terakhir diputar, rekomendasi, dan rak YouTube Music
-- Pencarian dengan saran otomatis dan filter (lagu, video, album, artis, playlist)
-- Charts, serta mood dan genre
-- Halaman album dan artis
+---
 
-### Pemutar
-- Antrean, Play next, dan Add to queue
-- Shuffle dan Repeat (mati, semua, satu)
-- Lirik sinkron dan mode karaoke
-- Lagu terkait
-- Sleep timer
-- Mini player dan layar Now Playing
-- Share lagu
+## Cara Install di Android
 
-### Library
-- Playlist buatan sendiri
-- Favorit, Saved, dan riwayat
-- Import dari link YouTube Music
-- Backup dan Restore
-- Data tersimpan di perangkatmu
+1. Buka halaman **[Releases Terbaru](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fyogaptc%2Fastri-music-releases%2Freleases%2Flatest)**.
+2. Pada bagian **Assets**, unduh file **`Astri-Music.apk`**.
+3. Buka file APK yang sudah diunduh.
+4. Jika muncul peringatan izin instalasi dari sumber ini, pilih **Izinkan / Allow**, lalu tekan **Install**.
+5. Untuk pengguna versi lama, **tidak perlu uninstall** — cukup install APK baru langsung di atas versi sebelumnya agar playlist & favorit tetap aman.
 
-### Khusus aplikasi Android
-- Tetap diputar di latar belakang dan saat layar terkunci
-- Lanjut otomatis ke lagu berikutnya
-- Update APK langsung dari dalam aplikasi
-- Log Update berisi riwayat perubahan
+---
 
-### Khusus versi web
-- Widget mengambang (Picture-in-Picture)
-- Pilihan kualitas audio
-- Ajakan download aplikasi di browser Android
+## Pertanyaan Umum (FAQ)
 
-## Update
+**Apakah playlist & favorit hilang saat update?**  
+Tidak. Selama kamu langsung install APK baru menimpa versi lama (tanpa uninstall), semua data tetap tersimpan.
 
-Perubahan tampilan otomatis masuk tanpa pasang ulang. Kalau ada APK baru, tombol update muncul di **Library → Log Update**.
+**Kenapa di halaman utama ada notifikasi update?**  
+Itu artinya versi APK terbaru sudah tersedia. Cukup tekan **Update Sekarang** di dalam aplikasi atau unduh manual dari halaman Releases di atas.
 
-## Catatan
+**Di mana hasil lagu yang di-download?**  
+Tersimpan di penyimpanan internal pada folder `Downloads/Astri Music/`.
 
-- Butuh koneksi internet untuk streaming.
-- Proyek ini tidak berafiliasi dengan YouTube, Google, atau Spotify.
-- Dikembangkan dari [YT-Music-Mod](https://github.com/ramax100/YT-Music-Mod).
+**Bisa dipakai di HP selain Android?**  
+Kamu tetap bisa memakai [versi web Astri Music](https://www.google.com/search?q=https%3A%2F%2Fmusik-psi-gules.vercel.app) langsung lewat browser.
+
+---
+
+## Kontak & Dukungan
+
+Ada kendala, bug, atau saran fitur baru? Hubungi developer langsung:
+
+- **Yoga Astri Yudistira**
+- [Instagram](https://www.instagram.com/yoga.ptc?bqrl=bTdsc2s4eWFzcGR5)
+- [Facebook](https://www.facebook.com/share/1DsXm3Toad/)
+
+---
+
+## Credit
+
+Berbasis pada proyek open-source [ramax100/YT-Music-Mod](https://github.com/ramax100/YT-Music-Mod).
