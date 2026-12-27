@@ -40,7 +40,6 @@ Kamu tetap bisa memakai [versi web Astri Music](https://www.google.com/search?q=
 
 Ada kendala, bug, atau saran fitur baru? Hubungi developer langsung:
 
-- **Yoga Astri Yudistira**
 - [Instagram](https://www.instagram.com/yoga.ptc?bqrl=bTdsc2s4eWFzcGR5)
 - [Facebook](https://www.facebook.com/share/1DsXm3Toad/)
 
