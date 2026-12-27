@@ -2,7 +2,7 @@
 
 **Aplikasi pemutar musik Android gratis, ringan, tanpa login.** Putar musik di latar belakang, baca lirik, atur antrean, dan download lagu langsung ke HP kamu.
 
-**[Download APK Terbaru](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fyogaptc%2Fastri-music-releases%2Freleases%2Flatest)** · **[Buka Versi Web](https://www.google.com/search?q=https%3A%2F%2Fmusik-psi-gules.vercel.app)**
+**[Download APK Terbaru](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fyogaptc%2Fastri-music-releases%2Freleases%2Flatest)** · **[Buka Versi Web](https://www.google.com/search?q=https%3A%2F%2Fwww.sbot.web.id)**
 
 ## Fitur Unggulan
 
@@ -34,12 +34,13 @@ Itu artinya versi APK terbaru sudah tersedia. Cukup tekan **Update Sekarang** di
 Tersimpan di penyimpanan internal pada folder `Downloads/Astri Music/`.
 
 **Bisa dipakai di HP selain Android?**  
-Kamu tetap bisa memakai [versi web Astri Music](https://www.google.com/search?q=https%3A%2F%2Fmusik-psi-gules.vercel.app) langsung lewat browser.
+Kamu tetap bisa memakai [versi web Astri Music](https://www.google.com/search?q=https%3A%2F%2Fwww.sbot.web.id) langsung lewat browser.
 
 ## Kontak & Dukungan
 
 Ada kendala, bug, atau saran fitur baru? Hubungi developer langsung:
 
+- **Yoga Astri Yudistira**
 - [Instagram](https://www.instagram.com/yoga.ptc?bqrl=bTdsc2s4eWFzcGR5)
 - [Facebook](https://www.facebook.com/share/1DsXm3Toad/)
 
